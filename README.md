@@ -16,6 +16,8 @@ Point at a word, press **Alt+Q**, and the translation is right there.
 
 **English** · [Русский](README.ru.md)
 
+<img src="docs/demo-ghost-of-tsushima.gif" width="800" alt="CatchUp freeze frame and word lookup in Ghost of Tsushima">
+
 </div>
 
 ---

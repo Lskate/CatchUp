@@ -16,6 +16,8 @@
 
 [English](README.md) · **Русский**
 
+<img src="docs/demo-ghost-of-tsushima.gif" width="800" alt="Стоп-кадр и перевод слова в Ghost of Tsushima">
+
 </div>
 
 ---
