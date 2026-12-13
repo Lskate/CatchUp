@@ -4,8 +4,8 @@
 
 # CatchUp <img src="docs/catchup-glasses.png" height="38" alt="">
 
-**A pop-up dictionary for games and any window on Windows.**
-Point at a word, press **Alt+Q**, and the translation is right there. One more click sends it to **Anki**.
+**A pop-up dictionary for games that sends your words straight to Anki.**
+Point at a word, press **Alt+Q**, read the translation, and one click turns it into an **Anki** card that syncs to your phone automatically.
 
 [![Latest release](https://img.shields.io/github/v/release/Lskate/CatchUp?color=e0442c)](https://github.com/Lskate/CatchUp/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Lskate/CatchUp/total?color=2ea44f)](https://github.com/Lskate/CatchUp/releases)
@@ -22,21 +22,21 @@ Point at a word, press **Alt+Q**, and the translation is right there. One more c
 
 ---
 
-Learning a language by playing games in it? Reading a visual novel, watching a show with subtitles, going through docs? Stop copying words into a browser tab. **Point at the word right in the game and press Alt+Q.** CatchUp reads the text on screen, finds the word in its dictionaries and shows the translation on top of the game. With a free Gemini key it also explains what the word means **in that exact sentence**.
-
 Tired of adding every new word to **Anki** by hand? One click saves the word with the sentence and a screenshot to "My words" and sends it to Anki as a card with audio. Sync with AnkiWeb runs automatically, so the card reaches your phone too.
+
+Learning a language by playing games in it? Reading a visual novel, watching a show with subtitles, going through docs? Stop copying words into a browser tab. **Point at the word right in the game and press Alt+Q.** CatchUp reads the text on screen, finds the word in its dictionaries and shows the translation on top of the game. With a free Gemini key it also explains what the word means **in that exact sentence**.
 
 ## Why CatchUp
 
 | | |
 |---|---|
+| <img src="docs/anki.png" height="18" alt=""> **Anki in one click** | Words, example sentences, screenshots and audio become Anki cards and sync to your phone through AnkiWeb automatically. No more typing cards by hand. |
 | 🎮 **Made for games** | Sees DirectX/Vulkan games in borderless windowed mode. Nothing is injected into the game and its memory is never read: it only takes a picture of the window, like screen recording does. |
 | ⏸ **Freeze frame** | Cursor hidden, subtitle about to vanish? **Alt+Shift+R** freezes the frame on top of the game and pauses it. Point at a word, read, press Esc and keep playing. |
 | 🔤 **Reads game fonts** | PaddleOCR handles outlines, glow, pixel and stylised fonts. |
 | 📚 **Offline dictionaries** | Wiktionary and other free dictionaries. Base forms are found automatically: *went → go*, *ging → gehen*, *книгой → книга*. |
 | 🤖 **Translation in context** | Gemini explains the word in this sentence and translates phrases and idioms (*kick the bucket*). Optional, bring your own free key. |
 | 🧩 **Phrases** | Hold Alt and move over several words to translate the whole phrase. |
-| <img src="docs/anki.png" height="18" alt=""> **Anki** | Words, example sentences, screenshots and audio become Anki cards and sync to your phone through AnkiWeb. |
 | 🔒 **Your data stays yours** | Everything is stored locally, the key is encrypted by Windows. No accounts, no telemetry. |
 
 ## Languages
