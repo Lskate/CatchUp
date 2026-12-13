@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/logo.png" width="120" alt="CatchUp">
+<img src="docs/catchup-mascot.png" width="120" alt="CatchUp">
 
 # CatchUp 🍅
 
