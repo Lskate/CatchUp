@@ -34,7 +34,7 @@ Like a word? One click saves it to "My words" with the sentence and a screenshot
 | 📚 **Offline dictionaries** | Wiktionary and other free dictionaries. Base forms are found automatically: *went → go*, *ging → gehen*, *книгой → книга*. |
 | 🤖 **Translation in context** | Gemini explains the word in this sentence and translates phrases and idioms (*kick the bucket*). Optional, bring your own free key. |
 | 🧩 **Phrases** | Hold Alt and move over several words to translate the whole phrase. |
-| 🗂 **Anki** | Words, example sentences, screenshots and audio become Anki cards and sync to your phone through AnkiWeb. |
+| <img src="docs/anki.png" height="18" alt=""> **Anki** | Words, example sentences, screenshots and audio become Anki cards and sync to your phone through AnkiWeb. |
 | 🔒 **Your data stays yours** | Everything is stored locally, the key is encrypted by Windows. No accounts, no telemetry. |
 
 ## Languages
