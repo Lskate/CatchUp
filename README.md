@@ -2,7 +2,7 @@
 
 <img src="docs/catchup-mascot.png" width="120" alt="CatchUp">
 
-# CatchUp 🍅
+# CatchUp <img src="docs/catchup-glasses.png" height="38" alt="">
 
 **A pop-up dictionary for games and any window on Windows.**
 Point at a word, press **Alt+Q**, and the translation is right there.
