@@ -1,59 +1,78 @@
+<div align="center">
+
+<img src="docs/logo.png" width="120" alt="CatchUp">
+
 # CatchUp 🍅
 
-**Всплывающий словарь для игр и любых окон Windows.** Наведите курсор на слово на изучаемом языке и нажмите **Alt+Q**: CatchUp распознает текст на экране, найдёт слово и покажет перевод из словарей, а с бесплатным ключом Gemini — ещё и перевод именно в этом предложении. Понравившиеся слова сохраняются в «Мои слова» и отправляются карточками в Anki.
+**A pop-up dictionary for games and any window on Windows.**
+Point at a word, press **Alt+Q**, and the translation is right there.
 
-*A pop-up dictionary for games and any Windows window: point at a word, press Alt+Q, get the translation. English description below.*
+[![Latest release](https://img.shields.io/github/v/release/Lskate/CatchUp?color=e0442c)](https://github.com/Lskate/CatchUp/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Lskate/CatchUp/total?color=2ea44f)](https://github.com/Lskate/CatchUp/releases)
+![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?logo=windows)
+![Free](https://img.shields.io/badge/price-free-brightgreen)
 
-**[⬇ Скачать последнюю версию](https://github.com/Lskate/CatchUp/releases/latest)**
+### [⬇ Download CatchUp](https://github.com/Lskate/CatchUp/releases/latest)
 
-## Что умеет
+**English** · [Русский](README.ru.md)
 
-- **Работает поверх игр**: видит DirectX/Vulkan-игры в оконном режиме без рамки, ничего не внедряет в игру и не читает её память.
-- **Стоп-кадр для игр (Alt+Shift+R)**: для игр, где не видно курсора и субтитры быстро уходят (Ghost of Tsushima, GTA). Программа снимает кадр, ставит игру на паузу и показывает кадр поверх. Наведите курсор на слово и нажмите Alt+Q или кликните по слову. Esc возвращает в игру.
-- **Языки текста**: английский, немецкий, французский, испанский, итальянский, португальский, польский, русский, украинский, японский, сербский (бета, латиница и кириллица).
-- **Словари офлайн**: Викисловарь и другие свободные словари, дополнительные скачиваются прямо из программы («Словари» → «Скачать словарь…»).
-- **Перевод в контексте** через Gemini API (по желанию, нужен свой бесплатный ключ): значение слова именно в этом предложении, начальная форма, перевод фразы.
-- **Фразы**: удерживайте Alt и ведите курсор по словам, чтобы перевести несколько слов сразу.
-- **«Мои слова» и Anki**: сохранение с примером и скриншотом, карточки по языкам, озвучка голосом Windows.
-
-## Установка
-
-Скачайте со страницы [Releases](https://github.com/Lskate/CatchUp/releases/latest) один из файлов:
-
-| Файл | Что это |
-|---|---|
-| `CatchUp-<версия>-Setup.exe` | Установщик. Права администратора не нужны, ставится в `%LOCALAPPDATA%\Programs\CatchUp`. Удаление — «Параметры» → «Приложения» → CatchUp. |
-| `CatchUp-<версия>-portable.zip` | Портативная версия: распакуйте куда угодно и запустите `CatchUp.exe`. |
-
-Нужна Windows 10 или 11, 64 бит. .NET и другие компоненты ставить не нужно, всё внутри. При первом запуске откроется мастер настройки: выбор языка, проверка горячей клавиши, ключ Gemini и Anki (по желанию).
-
-Windows SmartScreen может предупредить о «неизвестном издателе», потому что у программы нет платной цифровой подписи. Нажмите «Подробнее» → «Выполнить в любом случае».
-
-## Советы для игр
-
-- Ставьте в игре режим **«оконный без рамки» (borderless)**: в настоящем полноэкранном режиме снимок может быть чёрным.
-- Если курсора в игре не видно, используйте **стоп-кадр (Alt+Shift+R)**. Клавишу паузы (Esc, P или без паузы, для онлайн-игр) можно выбрать в «Настройки» → «Горячая клавиша».
-- Закрытие окна не выключает CatchUp: программа ждёт в трее у часов.
-
-## Ваши данные
-
-Слова, настройки и ключ Gemini хранятся только у вас на компьютере в `%LOCALAPPDATA%\CatchUp`. Ключ зашифрован средствами Windows (DPAPI). Текст отправляется в Gemini только по вашему Alt+Q и только если вы задали ключ.
-
-## Сторонние компоненты
-
-PaddleOCR (модели распознавания), ONNX Runtime, Windows App SDK, словари Викисловаря (через kaikki.org / wiktextract), JMdict и другие. Лицензии и источники — в файле `THIRD-PARTY-NOTICES.txt` внутри программы и в окне «О программе».
+</div>
 
 ---
 
-## English
+Learning a language by playing games in it? Reading a visual novel, watching a show with subtitles, going through docs? Stop copying words into a browser tab. **Point at the word right in the game and press Alt+Q.** CatchUp reads the text on screen, finds the word in its dictionaries and shows the translation on top of the game. With a free Gemini key it also explains what the word means **in that exact sentence**.
 
-**CatchUp** is a pop-up dictionary for games and any window on Windows. Point at a word in the language you are learning and press **Alt+Q**: CatchUp reads the text on screen, finds the word and shows dictionary entries, and with a free Gemini key also the meaning in that exact sentence. Save words to "My words" and send them to Anki as cards.
+Like a word? One click saves it to "My words" with the sentence and a screenshot, and from there it goes to **Anki** as a card with audio.
 
-- Works over games in borderless windowed mode; nothing is injected into the game.
-- **Freeze frame (Alt+Shift+R)** for games with a hidden cursor and fast subtitles: grabs the frame, pauses the game and shows the frame on top. Point at a word, press Alt+Q or click; Esc returns to the game.
-- Text languages: English, German, French, Spanish, Italian, Portuguese, Polish, Russian, Ukrainian, Japanese, Serbian (beta).
-- The interface is available in Russian and English.
+## Why CatchUp
 
-**Install:** download `CatchUp-<version>-Setup.exe` (no admin rights needed) or the portable zip from [Releases](https://github.com/Lskate/CatchUp/releases/latest). Windows 10 / 11, 64-bit.
+| | |
+|---|---|
+| 🎮 **Made for games** | Sees DirectX/Vulkan games in borderless windowed mode. Nothing is injected into the game and its memory is never read: it only takes a picture of the window, like screen recording does. |
+| ⏸ **Freeze frame** | Cursor hidden, subtitle about to vanish? **Alt+Shift+R** freezes the frame on top of the game and pauses it. Point at a word, read, press Esc and keep playing. |
+| 🔤 **Reads game fonts** | PaddleOCR handles outlines, glow, pixel and stylised fonts. |
+| 📚 **Offline dictionaries** | Wiktionary and other free dictionaries. Base forms are found automatically: *went → go*, *ging → gehen*, *книгой → книга*. |
+| 🤖 **Translation in context** | Gemini explains the word in this sentence and translates phrases and idioms (*kick the bucket*). Optional, bring your own free key. |
+| 🧩 **Phrases** | Hold Alt and move over several words to translate the whole phrase. |
+| 🗂 **Anki** | Words, example sentences, screenshots and audio become Anki cards and sync to your phone through AnkiWeb. |
+| 🔒 **Your data stays yours** | Everything is stored locally, the key is encrypted by Windows. No accounts, no telemetry. |
 
-© 2026 Lskate
+## Languages
+
+English · German · French · Spanish · Italian · Portuguese · Polish · Russian · Ukrainian · Japanese · Serbian (beta, Latin and Cyrillic).
+
+AI explanations come in your own language. The interface is in English or Russian.
+
+## Install
+
+1. Download [`CatchUp-<version>-Setup.exe`](https://github.com/Lskate/CatchUp/releases/latest). No admin rights needed.
+   Or take the portable `CatchUp-<version>-portable.zip`: unzip anywhere and run `CatchUp.exe`.
+2. The setup wizard picks your language, checks the hotkey and optionally connects Gemini and Anki.
+3. Point at a word and press **Alt+Q**.
+
+Windows 10 or 11, 64-bit. No .NET or runtimes to install, everything is included.
+
+> **SmartScreen warns about an "unknown publisher"?** The app has no paid code-signing certificate. Click "More info" → "Run anyway". SHA-256 checksums are listed in every release.
+
+## Tips for games
+
+- Use **borderless windowed** mode: in exclusive full-screen the capture can be black.
+- Cursor hidden? Use **freeze frame (Alt+Shift+R)**. Pick the pause key (Esc, P, or no pause for online games) in Settings → Hotkey.
+- Game in a different language than the one you study? Give it its own language in "Game profiles".
+- Closing the window doesn't quit CatchUp: it waits in the tray by the clock.
+
+## Feedback
+
+Found a bug or want another language? Open an [issue](https://github.com/Lskate/CatchUp/issues/new/choose) and attach a screenshot of the text that wasn't recognised.
+
+If CatchUp helps you, give the repository a ⭐ so other learners can find it.
+
+## Third-party components
+
+PaddleOCR (recognition models), ONNX Runtime, Windows App SDK, Wiktionary dictionaries (via [kaikki.org](https://kaikki.org) / wiktextract), JMdict and more. Licences and sources are in `THIRD-PARTY-NOTICES.txt` inside the app and in the About window.
+
+<div align="center">
+
+© 2026 Lskate · CatchUp is free
+
+</div>

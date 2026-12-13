@@ -1,0 +1,39 @@
+name: "🐞 Bug / Ошибка"
+description: "Something doesn't work / Что-то не работает"
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happened? / Что случилось?"
+      description: "What did you do, what did you expect, what did you get? / Что делали, что ожидали, что получилось?"
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: "Screenshot / Скриншот"
+      description: "Drag an image here. For recognition problems, show the text you pointed at. / Перетащите картинку сюда. Если слово не распозналось — покажите этот текст."
+  - type: input
+    id: version
+    attributes:
+      label: "CatchUp version / Версия CatchUp"
+      description: "About window / Окно «О программе»"
+      placeholder: "2.7.0"
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: "Game or program / Игра или программа"
+      placeholder: "Ghost of Tsushima, borderless"
+  - type: dropdown
+    id: windows
+    attributes:
+      label: "Windows"
+      options:
+        - "Windows 11"
+        - "Windows 10"
+  - type: markdown
+    attributes:
+      value: "⚠️ Never post your Gemini key. / Никогда не публикуйте свой ключ Gemini."
