@@ -5,7 +5,7 @@
 # CatchUp <img src="docs/catchup-glasses.png" height="38" alt="">
 
 **A pop-up dictionary for games and any window on Windows.**
-Point at a word, press **Alt+Q**, and the translation is right there.
+Point at a word, press **Alt+Q**, and the translation is right there. One more click sends it to **Anki**.
 
 [![Latest release](https://img.shields.io/github/v/release/Lskate/CatchUp?color=e0442c)](https://github.com/Lskate/CatchUp/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Lskate/CatchUp/total?color=2ea44f)](https://github.com/Lskate/CatchUp/releases)
@@ -24,7 +24,7 @@ Point at a word, press **Alt+Q**, and the translation is right there.
 
 Learning a language by playing games in it? Reading a visual novel, watching a show with subtitles, going through docs? Stop copying words into a browser tab. **Point at the word right in the game and press Alt+Q.** CatchUp reads the text on screen, finds the word in its dictionaries and shows the translation on top of the game. With a free Gemini key it also explains what the word means **in that exact sentence**.
 
-Like a word? One click saves it to "My words" with the sentence and a screenshot, and from there it goes to **Anki** as a card with audio.
+Tired of adding every new word to **Anki** by hand? One click saves the word with the sentence and a screenshot to "My words" and sends it to Anki as a card with audio. Sync with AnkiWeb runs automatically, so the card reaches your phone too.
 
 ## Why CatchUp
 
