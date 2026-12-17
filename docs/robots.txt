@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://lskate.github.io/CatchUp/sitemap.xml
