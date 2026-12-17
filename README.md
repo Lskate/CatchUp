@@ -12,7 +12,7 @@ Point at a word, press **Alt+Q**, read the translation, and one click turns it i
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?logo=windows)
 ![Free](https://img.shields.io/badge/price-free-brightgreen)
 
-### [⬇ Download CatchUp](https://github.com/Lskate/CatchUp/releases/latest)
+### [⬇ Download CatchUp](https://github.com/Lskate/CatchUp/releases/latest) · [Website](https://catchup-app.github.io/) · [Docs](https://catchup-app.github.io/docs/)
 
 **English** · [Русский](README.ru.md)
 
