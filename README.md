@@ -2,7 +2,7 @@
 
 <img src="docs/catchup-welcome.gif" width="360" alt="CatchUp: the tomato mascot says welcome in seven languages">
 
-# CatchUp <img src="docs/catchup-glasses.png" height="38" alt="">
+# CatchUp
 
 **A pop-up dictionary for games that sends your words straight to Anki.**
 Point at a word, press **Alt+Q**, read the translation, and one click turns it into an **Anki** card that syncs to your phone automatically.
