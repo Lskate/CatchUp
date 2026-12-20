@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/catchup-mascot.png" width="120" alt="CatchUp">
+<img src="docs/catchup-welcome.gif" width="360" alt="CatchUp: помидор-маскот говорит «добро пожаловать» на семи языках">
 
 # CatchUp <img src="docs/catchup-glasses.png" height="38" alt="">
 
