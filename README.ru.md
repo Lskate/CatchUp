@@ -12,7 +12,7 @@
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?logo=windows)
 ![Бесплатно](https://img.shields.io/badge/%D1%86%D0%B5%D0%BD%D0%B0-%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D0%BE-brightgreen)
 
-### [⬇ Скачать CatchUp](https://github.com/Lskate/CatchUp/releases/latest) · [Сайт](https://catchup-app.github.io/ru/) · [Документация](https://catchup-app.github.io/ru/docs/)
+### [⬇ Скачать CatchUp](https://github.com/Lskate/CatchUp/releases/latest) · [Сайт](https://catchup-app.github.io/ru/) · [Документация](https://catchup-app.github.io/ru/docs/) · [Discord](https://discord.gg/srXpB7dmvR)
 
 [English](README.md) · **Русский**
 
@@ -66,6 +66,8 @@ Windows 10 или 11, 64 бит. .NET и другие компоненты ст�
 ## Вопросы и идеи
 
 Нашёл ошибку или хочешь новый язык? Открой [Issue](https://github.com/Lskate/CatchUp/issues/new/choose) — приложи скриншот места, где слово не распозналось.
+
+Вопросы, ошибки и идеи — в [нашем Discord](https://discord.gg/srXpB7dmvR), там есть русский раздел.
 
 Понравилась программа — поставь ⭐ репозиторию, так её найдут другие.
 

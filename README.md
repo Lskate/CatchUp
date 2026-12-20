@@ -12,7 +12,7 @@ Point at a word, press **Alt+Q**, read the translation, and one click turns it i
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?logo=windows)
 ![Free](https://img.shields.io/badge/price-free-brightgreen)
 
-### [⬇ Download CatchUp](https://github.com/Lskate/CatchUp/releases/latest) · [Website](https://catchup-app.github.io/) · [Docs](https://catchup-app.github.io/docs/)
+### [⬇ Download CatchUp](https://github.com/Lskate/CatchUp/releases/latest) · [Website](https://catchup-app.github.io/) · [Docs](https://catchup-app.github.io/docs/) · [Discord](https://discord.gg/srXpB7dmvR)
 
 **English** · [Русский](README.ru.md)
 
@@ -66,6 +66,8 @@ Windows 10 or 11, 64-bit. No .NET or runtimes to install, everything is included
 ## Feedback
 
 Found a bug or want another language? Open an [issue](https://github.com/Lskate/CatchUp/issues/new/choose) and attach a screenshot of the text that wasn't recognised.
+
+Questions, bug reports and ideas: [join our Discord](https://discord.gg/srXpB7dmvR).
 
 If CatchUp helps you, give the repository a ⭐ so other learners can find it.
 
