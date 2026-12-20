@@ -65,9 +65,7 @@ Windows 10 or 11, 64-bit. No .NET or runtimes to install, everything is included
 
 ## Feedback
 
-Found a bug or want another language? Open an [issue](https://github.com/Lskate/CatchUp/issues/new/choose) and attach a screenshot of the text that wasn't recognised.
-
-Questions, bug reports and ideas: [join our Discord](https://discord.gg/srXpB7dmvR).
+Questions, a bug, or want another language? Ask in our [Discord](https://discord.gg/srXpB7dmvR) or open an [issue](https://github.com/Lskate/CatchUp/issues/new/choose), and attach a screenshot of the text that wasn't recognised.
 
 If CatchUp helps you, give the repository a ⭐ so other learners can find it.
 
